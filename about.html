@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Бидний тухай | Mapogu Restaurant</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="image/logo1.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <h2>Mapogu</h2>
+            <span>RESTAURANT</span>
+        </div>
+
+        <nav>
+            <a href="index.html">HOME</a>
+
+            <div class="dropdown">
+                <a href="menu.html">MENU ▾</a>
+                <div class="dropdown-content">
+                    <a href="menu.html">Үндсэн хоол</a>
+                    <a href="soup.html">Шөл</a>
+                    <a href="sidedish.html">Нэмэлт хоол</a>
+                    <a href="drink.html">Уух зүйлс</a>
+                </div>
+            </div>
+
+            <a href="about.html">ABOUT</a>
+            <a href="login.html">LOGIN</a>
+        </nav>
+
+        <a href="booking.html" class="book-btn">BOOK A TABLE</a>
+        <div class="date-time" id="dateTime"></div>
+    </header>
+
+<section class="menu about">
+    <h2>БИДНИЙ ТУХАЙ</h2>
+
+    <div class="about-box">
+        <h3>Бидний түүх</h3>
+        <p>Солонгос хоолны амтыг танд ойртуулах хүслээс Mapo-gu ресторан эхэлсэн. Гэр бүл, найз нөхдөөрөө тухтай хооллох орчинд тавтай морилно уу.</p>
+    </div>
+
+    <div class="about-box">
+        <h3>Mapo-gu · 마포구</h3>
+        <p></p>
+    </div>
+
+    <div class="about-grid">
+        <div class="about-box like-card" data-name="taste">
+            <h3>Амт</h3>
+            <button type="button" class="like-btn">👍 Таалагдлаа</button>
+            <p class="like-count" aria-live="polite">Ачаалж байна...</p>
+        </div>
+        <div class="about-box like-card" data-name="service">
+            <h3>Үйлчилгээ</h3>
+            <button type="button" class="like-btn">👍 Таалагдлаа</button>
+            <p class="like-count" aria-live="polite">Ачаалж байна...</p>
+        </div>
+    </div>
+
+    <div class="about-box contact-box">
+        <h3>Бидэнтэй холбогдох</h3>
+        <p>📍 [Рестораны хаяг]</p>
+
+        <!-- q= ард рестораны нэр эсвэл хаягаа бичнэ -->
+        <iframe class="map"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2665.149131291703!2d106.90446438710705!3d47.90926150399479!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x5d9693d2c04714d1%3A0x51b8646056d36a9c!2sMAPO-GU%20korean%20restaurant!5e0!3m2!1sen!2smn!4v1795858254676!5m2!1sen!2smn" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+            title="Рестораны байршил"
+            loading="lazy"
+            allowfullscreen></iframe>
+
+        <!-- instagram.com/ ард өөрийн хаягаа бичнэ -->
+        <a class="insta"
+            href="https://www.instagram.com/mapogu.eatery/"
+            target="_blank"
+            rel="noopener">Instagram: @Mapogu restaurant</a>
+    </div>
+</section>
+
+    <script src="like.js"></script>
+    <script src="date.js"></script>
+</body>
+</html>

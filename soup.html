@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Шөл | Mapogu Restaurant</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="image/logo1.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <h2>Mapogu</h2>
+            <span>RESTAURANT</span>
+        </div>
+
+        <nav>
+            <a href="index.html">HOME</a>
+
+            <div class="dropdown">
+                <a href="menu.html">MENU ▾</a>
+                <div class="dropdown-content">
+                    <a href="menu.html">Үндсэн хоол</a>
+                    <a href="soup.html">Шөл</a>
+                    <a href="sidedish.html">Нэмэлт хоол</a>
+                    <a href="drink.html">Уух зүйлс</a>
+                </div>
+            </div>
+
+            <a href="about.html">ABOUT</a>
+            
+            <a href="login.html">LOGIN</a>
+        </nav>
+
+        <a href="booking.html" class="book-btn">BOOK A TABLE</a>
+        <div class="date-time" id="dateTime"></div>
+    </header>
+
+    <section class="menu">
+        <h2>SOUP</h2>
+        <span>/ШӨЛ/</span>
+
+        <div class="image-container">
+            <div class="image-box" tabindex="0">
+                <img src="image/budejige-steam.gif" alt="Буде Чигэ">
+                <h3>Буде Чигэ</h3>
+                <p>35,000₮</p>
+                <div class="ingredients">
+                    <div>
+                        <span>Гахайн мах, хиам, зайдас, лаазалсан шош, кимчи, дүпү, сонгино, ногоон сонгино, мөөг, рамен гоймон, гочужан, гочугару, сармис, соё соус, элсэн чихэр, бяслаг.</span>
+                    </div>
+                </div>
+            </div>
+            <div class="image-box" tabindex="0">
+                <img src="image/uden-steam.gif" alt="Үдэн Шөл">
+                <h3>Үдэн Шөл</h3>
+                <p>25,000₮</p>
+                <div class="ingredients">
+                    <div>
+                        <span>Удон гоймон,сонгино, ногоон сонгино, мөөг, даши шөл, соё соус, давс.</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <script src="date.js"></script>
+
+</body>
+</html>
