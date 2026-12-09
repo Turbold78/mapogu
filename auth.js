@@ -25,7 +25,7 @@ if (registerForm) {
     registerForm.addEventListener("submit", async function (e) {
         e.preventDefault();                      // хуудас дахин ачаалахгүй
         const name = value("name").trim();
-        const email = (value("username").trim() + "@mandakh.org").toLowerCase();
+        const email = value("phone").trim();   // гар утасны дугаар нь нэвтрэх ID
         const password = value("password");
 
         if (!name) { message.textContent = "Нэрээ оруулна уу."; return; }
@@ -37,7 +37,7 @@ if (registerForm) {
         try {
             const users = getUsers();
             if (users.some(function (u) { return u.email === email; })) {
-                message.textContent = "Энэ хэрэглэгчийн нэр бүртгэлтэй байна.";
+                message.textContent = "Энэ утасны дугаар бүртгэлтэй байна.";
                 return;
             }
             users.push({ name: name, email: email, password: await hashText(password) });
@@ -53,7 +53,7 @@ if (registerForm) {
 if (loginForm) {
     loginForm.addEventListener("submit", async function (e) {
         e.preventDefault();
-        const email = value("email").trim().toLowerCase();
+        const email = value("phone").trim();
 
         try {
             const hashed = await hashText(value("password"));
@@ -61,7 +61,7 @@ if (loginForm) {
                 return u.email === email && u.password === hashed;
             });
             if (!user) {
-                message.textContent = "И-мэйл эсвэл нууц үг буруу байна.";
+                message.textContent = "Утасны дугаар эсвэл нууц үг буруу байна.";
                 return;
             }
             message.textContent = "Тавтай морил, " + user.name + "!";

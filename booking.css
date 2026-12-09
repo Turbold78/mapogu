@@ -1,0 +1,58 @@
+/* =============================================
+   16. Ширээ захиалах
+   ============================================= */
+.booking-box {
+    max-width: 560px;
+    margin: 32px auto 0;
+    padding: 24px;
+    text-align: left;
+    background: rgba(20, 12, 10, 0.92);
+    border: 1px solid rgba(212, 175, 106, 0.3);
+    border-radius: 12px;
+}
+
+.booking-box[hidden] { display: none; }
+
+.booking-box .form-row {
+    display: grid;
+    grid-template-columns: 150px minmax(0, 1fr);
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 14px;
+    font-size: 14px;
+}
+
+.booking-box input,
+.booking-box select,
+.booking-box textarea {
+    width: 100%;
+    padding: 10px;
+    font: inherit;
+    font-size: 16px;
+    color: #F5E9D3;
+    color-scheme: dark;
+    background: #1A1412;
+    border: 1px solid rgba(212, 175, 106, 0.4);
+    border-radius: 6px;
+}
+
+.booking-submit {
+    width: 100%;
+    padding: 13px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #1A1412;
+    background: #D4AF6A;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.booking-done { text-align: center; }
+.booking-done h3 { margin-bottom: 12px; color: #D4AF6A; }
+.booking-done .book-btn { display: inline-block; margin-top: 16px; }
+
+@media (max-width: 600px) {
+    .booking-box { padding: 16px; }
+    .booking-box .form-row { grid-template-columns: 1fr; gap: 6px; }
+}

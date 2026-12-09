@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ширээ захиалах | Mapogu Restaurant</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="booking.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <h2>Mapogu</h2>
+            <span>RESTAURANT</span>
+        </div>
+
+        <nav>
+            <a href="index.html">HOME</a>
+
+            <div class="dropdown">
+                <a href="menu.html">MENU ▾</a>
+                <div class="dropdown-content">
+                    <a href="menu.html">Үндсэн хоол</a>
+                    <a href="soup.html">Шөл</a>
+                    <a href="sidedish.html">Нэмэлт хоол</a>
+                    <a href="drink.html">Уух зүйлс</a>
+                </div>
+            </div>
+
+            <a href="about.html">ABOUT</a>
+            <a href="login.html">LOGIN</a>
+        </nav>
+
+        <a href="booking.html" class="book-btn">BOOK A TABLE</a>
+    </header>
+
+<section class="menu">
+        <h2>ШИРЭЭ ЗАХИАЛАХ</h2>
+
+        <form class="booking-box" id="bookingForm" autocomplete="off">
+            <div class="form-row">
+                <label for="bName">Нэр:</label>
+                <input type="text" id="bName" required>
+            </div>
+            <div class="form-row">
+                <label for="bPhone">Утасны дугаар:</label>
+                <input type="tel" id="bPhone" pattern="[0-9]{8}" title="8 оронтой дугаар" required>
+            </div>
+            
+            </div>
+            <div class="form-row">
+                <label for="bTime">Цаг:</label>
+                <select id="bTime" required>
+                    <option value="">Сонгох</option>
+                    <option>11:00</option>
+                    <option>11:30</option>
+                    <option>12:00</option>
+                    <option>12:30</option>
+                    <option>13:00</option>
+                    <option>13:30</option>
+                    <option>14:00</option>
+                    <option>14:30</option>
+                    <option>15:00</option>
+                    <option>15:30</option>
+                    <option>16:00</option>
+                    <option>16:30</option>
+                    <option>17:00</option>
+                    <option>17:30</option>
+                    <option>18:00</option>
+                    <option>18:30</option>
+                    <option>19:00</option>
+                    <option>19:30</option>
+                    <option>20:00</option>
+                    <option>20:30</option>
+                    <option>21:00</option>
+                    <option>21:30</option>
+                    <option>22:00</option>
+                    <option>22:30</option>
+                </select>
+            </div>
+            
+            
+
+            <button type="submit" class="booking-submit">Захиалах</button>
+            <p class="auth-message" id="bookingError" role="alert"></p>
+        </form>
+
+        <div class="booking-box booking-done" id="bookingDone" hidden>
+            <h3>✔ Захиалга хүлээн авлаа</h3>
+            <p id="bookingSummary"></p>
+            <p class="auth-note">Туршилтын хувилбар: захиалга зөвхөн энэ хөтөч дээр хадгалагдсан.</p>
+            <a href="booking.html" class="book-btn">Шинэ захиалга</a>
+        </div>
+    </section>
+
+    <script src="booking.js"></script>
+</body>
+</html>
