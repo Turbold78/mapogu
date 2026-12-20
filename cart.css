@@ -1,0 +1,166 @@
+/* =============================================
+   Сагс (header товч + хажуугийн drawer)
+   ============================================= */
+.cart-btn {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 12px 16px;
+    font: inherit;
+    font-size: 13px;
+    font-weight: bold;
+    color: #F5E9D3;
+    background: transparent;
+    border: 1px solid #D4AF6A;
+    border-radius: 4px;
+    cursor: pointer;
+    white-space: nowrap;
+}
+.cart-btn:hover { background: rgba(212, 175, 106, 0.18); }
+.cart-badge {
+    min-width: 20px;
+    padding: 1px 6px;
+    font-size: 12px;
+    line-height: 18px;
+    text-align: center;
+    color: #1A1412;
+    background: #D4AF6A;
+    border-radius: 10px;
+}
+.cart-badge[hidden] { display: none; }
+
+body.cart-open { overflow: hidden; }
+
+.cart-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 998;
+    background: rgba(0, 0, 0, 0.6);
+}
+.cart-overlay[hidden], .cart-drawer[hidden] { display: none; }
+
+.cart-drawer {
+    position: fixed;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 999;
+    display: flex;
+    flex-direction: column;
+    width: min(420px, 100%);
+    color: #F5E9D3;
+    text-align: left;
+    background: #1A1412;
+    border-left: 1px solid rgba(212, 175, 106, 0.4);
+    box-shadow: -8px 0 24px rgba(0, 0, 0, 0.5);
+}
+.cart-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 20px;
+    background: #8F2820;
+}
+.cart-head h3 { margin: 0; font-size: 18px; }
+.cart-close {
+    width: 34px;
+    height: 34px;
+    font-size: 16px;
+    color: #F5E9D3;
+    background: transparent;
+    border: 1px solid rgba(245, 233, 211, 0.5);
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.cart-body { flex: 1; overflow-y: auto; padding: 14px 20px; }
+.cart-lines { list-style: none; margin: 0; padding: 0; }
+.cart-lines li {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto auto;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 0;
+    font-size: 14px;
+    border-bottom: 1px solid rgba(212, 175, 106, 0.15);
+}
+.cart-line-qty { display: inline-flex; align-items: center; gap: 8px; }
+.cart-line-sum { min-width: 78px; text-align: right; white-space: nowrap; }
+.cart-empty-msg { margin: 6px 0 14px; font-size: 14px; color: #b9a98a; }
+.cart-empty-msg[hidden] { display: none; }
+
+.cart-qty-btn, .cart-add {
+    min-width: 30px;
+    padding: 4px 9px;
+    font: inherit;
+    font-size: 15px;
+    color: #1A1412;
+    background: #D4AF6A;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.cart-menu { margin-top: 16px; }
+.cart-menu summary { cursor: pointer; color: #D4AF6A; font-weight: bold; }
+.cart-menu h4 {
+    margin: 14px 0 4px;
+    font-size: 12px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #D4AF6A;
+}
+.cart-menu-row {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto auto;
+    align-items: center;
+    gap: 10px;
+    padding: 6px 0;
+    font-size: 14px;
+}
+.cart-menu-price { color: #b9a98a; white-space: nowrap; }
+
+.cart-foot {
+    padding: 14px 20px 18px;
+    background: #140E0C;
+    border-top: 1px solid rgba(212, 175, 106, 0.4);
+}
+.cart-total-row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 18px;
+}
+.cart-total-row strong { color: #D4AF6A; }
+.cart-actions { display: flex; gap: 10px; margin-top: 12px; }
+.cart-clear-btn {
+    padding: 11px 14px;
+    font: inherit;
+    font-size: 13px;
+    color: #F5E9D3;
+    background: transparent;
+    border: 1px solid rgba(212, 175, 106, 0.4);
+    border-radius: 6px;
+    cursor: pointer;
+}
+.cart-clear-btn[hidden] { display: none; }
+.cart-order {
+    flex: 1;
+    padding: 12px;
+    font-size: 14px;
+    font-weight: bold;
+    text-align: center;
+    text-decoration: none;
+    color: #1A1412;
+    background: #D4AF6A;
+    border-radius: 6px;
+}
+
+@media (max-width: 600px) {
+    .cart-btn { padding: 9px 10px; font-size: 11px; }
+    .cart-btn-text { display: none; }
+}
+
+/* Сагсны товч нэмэгдсэн тул header-ийн огнооны хайрцаг шахагдахгүй байлгана */
+header { gap: 18px; flex-wrap: wrap; }
+.date-time { flex: 0 0 auto; white-space: nowrap; padding: 8px 14px; }
